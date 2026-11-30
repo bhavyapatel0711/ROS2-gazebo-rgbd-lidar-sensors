@@ -2,6 +2,8 @@
 
 A sensor-equipped mobile robot in Gazebo with ROS 2 bridges for camera images, LiDAR scans, odometry, and TF. RViz displays the robot and live scan data.
 
+Completed as part of [WinteROS 2025](https://gymkhana.iitb.ac.in/instiapp/event/winteros-bootcamp--electronics-and-robotics-club-c538d1c6), a ROS bootcamp conducted by the Electronics and Robotics Club (ERC), IIT Bombay. Package and model provenance is documented in [Attribution](docs/ATTRIBUTION.md).
+
 ![Sensor rover in Gazebo](docs/evidence/sensor-rover-gazebo.png)
 
 ![Sensor rover and LiDAR points in RViz](docs/evidence/sensor-rover-rviz.png)

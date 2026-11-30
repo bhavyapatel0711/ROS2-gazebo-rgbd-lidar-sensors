@@ -1,4 +1,4 @@
-# Gazebo RGB and LiDAR Rover
+# ROS2 Gazebo RGB-D and LiDAR Sensors
 
 A sensor-equipped mobile robot in Gazebo with ROS 2 bridges for camera images, LiDAR scans, odometry, and TF. RViz displays the robot and live scan data.
 
@@ -14,7 +14,7 @@ Both screenshots were captured from the same live launch. The Gazebo robot spawn
 - `src/mogi_trajectory_server`: upstream trajectory-path helper used by the historical sensor launch.
 - `models/`: offline models referenced by the world.
 
-This repository is a standalone ROS workspace. It is intentionally separate from the final autonomous manipulator, which adapts the sensor robot further.
+This repository is a standalone ROS workspace. The [autonomous pickup and exploration project](https://github.com/bhavyapatel0711/ROS2-autonomous-pickup-and-exploration) adapts the sensor robot further.
 
 ## Requirements and build
 
